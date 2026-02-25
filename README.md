@@ -15,7 +15,7 @@ Bu proje, akademik dökümanlar ve ders notları üzerinde yüksek doğrulukla �
 * **Embedding:** `intfloat/multilingual-e5-large` (HuggingFace)
 * **Vector Store:** ChromaDB (Persist Optimized)
 * **Framework:** LangChain & Streamlit
-* **Donanım Hızlandırma:** CUDA / MPS (Apple Silicon) / CPU otomatik algılama.
+* **Donanım Hızlandırma:** CUDA / CPU otomatik algılama.
 
 ## Gereksinimler
 1.  **Ollama:** Arka planda çalışıyor olmalıdır (`ollama serve`).
